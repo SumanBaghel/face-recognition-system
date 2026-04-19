@@ -145,6 +145,3 @@ JANE_SMITH,09:15:44,Mumbai
 
 ---
 
-## 📄 License
-
-This project is open-source under the [MIT License](LICENSE).
